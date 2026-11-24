@@ -74,6 +74,20 @@ nav a:hover { color: var(--text); }
   max-width: 600px;
   margin: 0 auto;
 }
+.cta { margin-top: 28px; }
+.btn {
+  display: inline-block;
+  padding: 14px 28px;
+  border-radius: var(--radius);
+  background: var(--accent);
+  color: #fff;
+  font-weight: 700;
+  font-size: 18px;
+  text-decoration: none;
+}
+.btn:hover { background: #9657f0; color: #fff; }
+.hero .cta-note { font-size: 14px; margin-top: 10px; }
+
 .pill {
   display: inline-block;
   margin-top: 24px;
